@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Check } from "lucide-react";
 
 import { cn } from "@/shared/lib/utils";
@@ -53,12 +52,16 @@ export function FeatureSection({ feature, reverse }: FeatureSectionProps) {
           reverse && "md:order-1",
         )}
       >
-        <Image
+        <video
           src={feature.media.src}
-          alt={feature.media.alt}
+          poster={feature.media.poster}
           width={feature.media.width}
           height={feature.media.height}
-          unoptimized
+          aria-label={feature.media.alt}
+          autoPlay
+          loop
+          muted
+          playsInline
           className="h-auto w-full"
         />
       </div>

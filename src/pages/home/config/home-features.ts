@@ -6,6 +6,7 @@ export type HomeFeature = {
   points: string[];
   media: {
     src: string;
+    poster: string;
     alt: string;
     width: number;
     height: number;
@@ -25,7 +26,8 @@ export const HOME_FEATURES: HomeFeature[] = [
       "코드를 고치면 이전 코드 기준 힌트라고 알려줘요",
     ],
     media: {
-      src: "/readme/hint-stream-abort.gif",
+      src: "/home/hint-stream-abort.mp4",
+      poster: "/home/hint-stream-abort.webp",
       alt: "1단계 힌트를 받은 뒤 2단계 힌트를 받다가 중단하는 화면",
       width: 1280,
       height: 885,
@@ -43,7 +45,8 @@ export const HOME_FEATURES: HomeFeature[] = [
       "console.log 출력은 콘솔 탭에서 따로 확인해요",
     ],
     media: {
-      src: "/readme/run-worker-timeout.gif",
+      src: "/home/run-worker-timeout.mp4",
+      poster: "/home/run-worker-timeout.webp",
       alt: "무한 루프 코드를 실행해도 화면이 멈추지 않고 5초 뒤 시간 초과가 표시되는 화면",
       width: 1200,
       height: 780,
@@ -61,7 +64,8 @@ export const HOME_FEATURES: HomeFeature[] = [
       "어떤 코드를 남길지 직접 골라요",
     ],
     media: {
-      src: "/readme/save-conflict-diff.gif",
+      src: "/home/save-conflict-diff.mp4",
+      poster: "/home/save-conflict-diff.webp",
       alt: "두 탭에서 같은 코드를 수정해 충돌 안내와 차이 비교가 나타나는 화면",
       width: 1280,
       height: 686,
